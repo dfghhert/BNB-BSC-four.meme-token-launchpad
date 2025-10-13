@@ -9,3 +9,4 @@ Forked funtionality of four.meme website.
 
 If you have any question or something, feel free to reach out me anytime.
 
+## Developer: [@Manokil](https://t.me/Rust0x_726)
